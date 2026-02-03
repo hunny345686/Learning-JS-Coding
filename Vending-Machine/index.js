@@ -105,5 +105,5 @@ vm.userSelectProduct(2)
 const msg1 = vm.userInsertMoney(500)
 // const msg5 = vm.userInsertMoney(10)
 
-console.log(msg1)
+// console.log(msg1)
 // console.log("Entire Object ", vm)
